@@ -1,0 +1,25 @@
+{
+  "users": {
+    "credentials": {
+      "standardUser": {
+        "username": "user1@example.com",
+        "password": "Passw0rd!"
+      },
+      "adminUser": {
+        "username": "admin@example.com",
+        "password": "Adm1n!"
+      }
+    },
+    "create": {
+      "validUser": {
+        "email": "${randomEmail}",
+        "firstName": "${randomFirstName}",
+        "lastName": "${randomLastName}"
+      }
+    },
+    "ids": {
+      "validUserId": "1",
+      "invalidUserId": "9999999"
+    }
+  }
+}

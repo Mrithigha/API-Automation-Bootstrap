@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="API Automation Suite" verbose="1" parallel="tests" thread-count="4">
+    <test name="API Tests">
+        <classes>
+            <class name="com.framework.runners.TestRunner"/>
+        </classes>
+    </test>
+</suite>

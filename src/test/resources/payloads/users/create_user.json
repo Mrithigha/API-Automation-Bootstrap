@@ -1,0 +1,11 @@
+{
+  "firstName": "Jane",
+  "lastName": "Doe",
+  "email": "jane.doe@example.com",
+  "phoneNumber": "+15555550100",
+  "address": {
+    "line1": "1 Infinite Loop",
+    "city": "Cupertino",
+    "country": "US"
+  }
+}
